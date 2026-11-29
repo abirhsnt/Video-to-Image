@@ -20,10 +20,7 @@ jobs:
       - name: Create Debug Keystore
         run: |
           if [ ! -f "debug.keystore" ]; then
-            STORE_PASS=$( (grep -oP 'storePassword\s*=\s*"\K[^"]+' app/build.gradle.kts || true) | head -n 1 )
-            KEY_ALIAS=$( (grep -oP 'keyAlias\s*=\s*"\K[^"]+' app/build.gradle.kts || true) | head -n 1 )
-            KEY_PASS=$( (grep -oP 'keyPassword\s*=\s*"\K[^"]+' app/build.gradle.kts || true) | head -n 1 )
-            keytool -genkeypair -v -keystore debug.keystore -storepass "${STORE_PASS:-android}" -alias "${KEY_ALIAS:-androiddebugkey}" -keypass "${KEY_PASS:-android}" -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
+            keytool -genkeypair -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
           fi
 
       - name: Setup Gradle
