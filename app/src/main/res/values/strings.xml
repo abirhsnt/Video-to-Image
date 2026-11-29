@@ -1,0 +1,66 @@
+<resources>
+    <string name="app_name">Video to Image</string>
+    <string name="app_tagline">Extract Every Moment. Preserve Every Pixel.</string>
+    <string name="offline_privacy_badge">100% Offline • On-Device Decoding</string>
+    <string name="action_add_video">ADD VIDEO</string>
+    <string name="action_add_video_subtitle">MP4, MOV, MKV, WebM, 3GP &amp; more</string>
+    <string name="section_saved_images">Saved Images</string>
+    <string name="section_saved_images_empty">No extracted frames yet</string>
+    <string name="section_recent_videos">Recent Videos</string>
+    <string name="section_recent_videos_empty_title">No recent videos</string>
+    <string name="section_recent_videos_empty_body">Tap ADD VIDEO above to choose a video from your device and extract lossless PNG frames at maximum original resolution.</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_gallery">Gallery</string>
+
+    <string name="spec_original_res">Native Resolution</string>
+    <string name="spec_lossless_png">Lossless PNG</string>
+    <string name="spec_frame_accurate">Frame-Accurate</string>
+
+    <string name="player_extracting">Extracting Original Resolution…</string>
+    <string name="player_info_title">Video Details</string>
+    <string name="player_hdr_notice">HDR source (%1$s) detected. Extracted PNG frames are tone-mapped to 8-bit sRGB PNG by the Android decoder.</string>
+    <string name="player_decoder_warning">Device decoder caps below %1$d×%2$d for %3$s. Extracted frame will preserve actual decoded pixels without upscaling.</string>
+    <string name="player_unsupported_title">Cannot Play Video</string>
+    <string name="player_choose_another">Choose Another Video</string>
+
+    <string name="cd_app_logo">Video to Image app emblem</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_video_info">Show video file information</string>
+    <string name="cd_jump_start">Jump to beginning of video</string>
+    <string name="cd_prev_frame">Step backward one frame</string>
+    <string name="cd_play">Play video</string>
+    <string name="cd_pause">Pause video</string>
+    <string name="cd_next_frame">Step forward one frame</string>
+    <string name="cd_jump_end">Jump to end of video</string>
+    <string name="cd_capture_frame">Capture frame at current timestamp</string>
+    <string name="cd_share_image">Share extracted PNG image</string>
+    <string name="cd_open_external_gallery">Open image in device gallery viewer</string>
+    <string name="cd_delete_image">Delete extracted image</string>
+    <string name="cd_remove_recent">Remove video from recents</string>
+
+    <string name="preview_title">Extracted Frame</string>
+    <string name="preview_format_badge">LOSSLESS PNG</string>
+    <string name="preview_resolution_label">Resolution</string>
+    <string name="preview_format_label">Format</string>
+    <string name="preview_format_value">PNG (Lossless)</string>
+    <string name="preview_file_size_label">File Size</string>
+    <string name="preview_timestamp_label">Timestamp</string>
+    <string name="preview_save_to_gallery">Save to Gallery</string>
+    <string name="preview_saved_to_gallery">Saved to Pictures/Video to Image</string>
+    <string name="preview_capture_another">Capture Another Frame</string>
+    <string name="preview_pinch_hint">Pinch or double-tap to inspect pixels</string>
+
+    <string name="gallery_title">Saved Images</string>
+    <string name="gallery_subtitle">Pictures/Video to Image/</string>
+    <string name="gallery_empty_title">Your gallery is empty</string>
+    <string name="gallery_empty_body">Extracted PNG frames saved from your videos will appear here with full resolution metadata.</string>
+    <string name="gallery_action_share">Share</string>
+    <string name="gallery_action_open_viewer">Open in Gallery</string>
+    <string name="gallery_action_delete">Delete</string>
+    <string name="gallery_delete_confirm_title">Delete extracted image?</string>
+    <string name="gallery_delete_confirm_body">This will permanently remove \"%1$s\" from your device gallery.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_retry">Retry</string>
+</resources>

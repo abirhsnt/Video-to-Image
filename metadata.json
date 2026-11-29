@@ -1,0 +1,6 @@
+{
+  "name": "Video to Image",
+  "description": "Extract maximum original resolution lossless PNG still frames from any video completely offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
